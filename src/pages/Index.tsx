@@ -6,114 +6,116 @@ import { InterviewerInsights } from "@/components/report/InterviewerInsights";
 import { ResourcesSection } from "@/components/report/ResourcesSection";
 
 const candidateData = {
-  name: "Harshit Pandey",
+  name: "Aditi Rauthan",
   recommendation: "Strong Hire",
-  overallScore: 129.91,
-  codingScore: 100.91,
-  dsaScore: 6,
+  overallScore: 167,
+  codingScore: 120,
+  dsaScore: 9,
   resumeUrl:
-    "https://nw-forms-backend-media-static.s3.ap-south-1.amazonaws.com/ccbp_prod/media/upload/resume/1764039923120_Harshit_Pandey_MNNIT_fce91779-708c-4c5c-b529-b02bf830f6e6.pdf",
+    "https://nw-forms-backend-media-static.s3.ap-south-1.amazonaws.com/ccbp_prod/media/upload/resume/1762536310850_OnCampus4thyrResume-1_aa56c765-a285-4bbb-b7ac-9d1bd718682f.pdf",
   topinReportUrl:
-    "https://config.topin.tech/candidate-statistics/0465f9d9-ed0f-402e-8d4f-d9d07688f124/653bf935-af9d-42b3-ba10-0c3bedb704b6",
+    "https://config.topin.tech/candidate-statistics/9ed71c30-dc7b-4d83-903e-6494a9c9fb1f/623f4691-502c-45df-93eb-31205be1c938",
 };
 
 const tr1Data = {
   type: "dsa" as const,
   title: "TR1 – DSA Interview",
-  subtitle: "Advanced String & Array Problems | Optimal Thinking",
-  interviewer: "Praveena",
-  duration: "1 Hour 11 Minutes",
+  subtitle: "Advanced Array & Subarray Problems | Optimal Thinking",
+  interviewer: "Megha Gupta",
+  duration: "1 Hour 16 Minutes",
   focusAreas: [
-    "String Manipulation",
-    "Array Partitioning",
-    "Two-Pointer Techniques",
+    "Arrays",
+    "Prefix Sum",
+    "Hashing",
+    "Subarray Patterns",
     "Edge-Case Handling",
     "Optimization",
   ],
   questions: [
-    "Take K of Each Character From Left and Right",
-    "Ways to Split Array Into Good Subarrays",
+    "Longest Subarray of 1s After Deleting One Element",
+    "Count Prime Gap Balanced Subarrays",
   ],
   insights: [
     {
-      title: "Optimization Thinking",
+      title: "High-Level Problem Solving",
       description:
-        "Showed the ability to convert brute-force logic into optimal solutions using two-pointer and prefix-based strategies.",
+        "Aditi demonstrated strong reasoning skills and the ability to handle complex array + prefix sum-based problems confidently.",
     },
     {
-      title: "Edge-Case Identification",
+      title: "Structured Optimization",
       description:
-        "Handled boundary cases effectively, especially in string-window and split-based problems.",
+        "Converted brute-force approaches into optimal solutions using hashing and prefix computation patterns.",
     },
     {
-      title: "Clarity in Communication",
+      title: "Strong Communication",
       description:
-        "Explained each step with clarity, making the thought process easy to follow.",
+        "Explained thought process clearly, walking through each step and edge case with high clarity.",
     },
   ],
   recordingTitle: "NxtWave Employability – DSA Interview",
-  recordingSubtitle: "Harshit Pandey – Recording Session",
+  recordingSubtitle: "Aditi Rauthan – Recording Session",
   recordingUrl:
-    "https://drive.google.com/file/d/16eAoSH1fCEzrT4aTmVP6xz8JaJAkd2XN/view?usp=sharing",
+    "https://drive.google.com/file/d/1_pkH-bFYwLr0t2ZCTmIF_HjhqQsecx-J/view?usp=sharing",
 };
 
 const tr2Data = {
   type: "technical" as const,
   title: "TR2 – Technical & System Interview",
-  subtitle: "Full Stack | Practical Scenarios | Real World Systems",
-  interviewer: "Archita Sundaray",
+  subtitle: "Full Stack | Real Projects | Scalable Thinking",
+  interviewer: "Disha",
   duration: "1 Hour",
   focusAreas: [
-    "DSA basics (arrays, logic, complexity)",
-    "Semantic HTML, Box Model, Flexbox",
-    "JavaScript + React Internals",
-    "Node.js + Express + Middleware",
-    "Database Schema Design & Indexing",
-    "Networking Basics & Reliability",
+    "DSA (arrays, prefix sum, subarrays)",
+    "Semantic HTML & Responsive CSS",
+    "JavaScript + React (Hooks, Optimization, React Query)",
+    "Node + Express concepts",
+    "Database modeling (MongoDB)",
+    "System Behavior & Edge Cases",
+    "OOPS and CS fundamentals",
   ],
   questions: [
-    "Explain WebSockets and why they are better than polling.",
-    "Solve: Product of Array Except Self (brute force + optimized).",
-    "Explain semantic HTML and accessibility benefits.",
-    "Design a paginated GET API for product listings.",
-    "Implement a stack using only queues with proper complexities.",
+    "Explain MongoDB data modeling for users, vendors, and bookings.",
+    "Handle failure case when payment succeeds but booking fails.",
+    "Solve: longest subarray with equal 0s and 1s (optimized).",
+    "Frontend performance optimization for large vendor lists.",
+    "Explain difference: abstract class vs interface + middleware use in Express.",
   ],
   insights: [
     {
-      title: "Full-Stack Strength",
+      title: "Strong Full-Stack Knowledge",
       description:
-        "Demonstrated solid understanding across frontend, backend, and database concepts with clarity.",
+        "Aditi showed confidence in React, backend workflows, MongoDB schema design, and real-world API interactions.",
     },
     {
-      title: "Strong DSA Fundamentals",
+      title: "Practical Engineering Thinking",
       description:
-        "Logical and systematic approach to array transformations and edge-case handling.",
+        "Handled edge cases like payment failure/bookings mismatch with maturity and understanding of reliability patterns.",
     },
     {
-      title: "System Design Awareness",
+      title: "DSA Proficiency",
       description:
-        "Understands API structuring, pagination, and scalability considerations.",
+        "Efficiently solved prefix-sum-heavy problems with clear explanations and time-space reasoning.",
     },
   ],
   recordingTitle: "NxtWave Employability – Technical Interview Round 2",
-  recordingSubtitle: "Harshit Pandey – Recording Session",
+  recordingSubtitle: "Aditi Rauthan – Recording Session",
   recordingUrl:
-    "https://drive.google.com/file/d/1AXr2Kazne3xPfyL7C7XsOAfGeAz4qmum/view?usp=sharing",
+    "https://drive.google.com/file/d/1Sxxu-ZEVM_oR1mh5_Mj5WV3WeH_Y5xsu/view?usp=sharing",
 };
 
 const strengths = [
-  "Strong grasp of array and string-based DSA problems.",
-  "Excellent understanding of semantic HTML, accessibility, and modern CSS layouts.",
-  "Deep knowledge of JavaScript fundamentals and React internals.",
-  "Clear breakdown of backend concepts like middleware and async handling.",
-  "Good understanding of schema design and indexing strategies in databases.",
+  "Excellent command over prefix-sum, hashing, and subarray techniques.",
+  "Strong frontend skills with React, hooks, performance optimization, and React Query.",
+  "Clear understanding of backend flows including payments, error handling, and middleware.",
+  "Good understanding of database design and relationships in MongoDB.",
+  "Communicates complex ideas clearly with structured reasoning.",
 ];
 
 const improvements = [
-  "Increase exposure to large-scale system design patterns.",
-  "Strengthen advanced React patterns and performance optimization.",
-  "Practice more complex DSA problems involving graphs and DP.",
-  "Improve backend scalability strategies including caching and load handling.",
+  "Expand DSA depth into DP, sliding window, and graph patterns.",
+  "Improve backend scalability strategies with caching and distributed systems.",
+  "Enhance React performance patterns such as memoization and virtualization.",
+  "Gain more exposure to advanced system design concepts.",
 ];
 
 const resources = [
@@ -172,9 +174,9 @@ const Index = () => {
 
           <InterviewerInsights
             hiringSignal="Strong Hire"
-            confidenceLevel="High (92%)"
-            industryReadiness="Job Ready"
-            summary="Harshit Pandey demonstrated strong fundamental and practical engineering skills. His clarity in problem-solving, full-stack understanding, and structured approach to both DSA and system design make him a reliable and industry-ready candidate. Both interviewers rated him highly for communication, coding, and technical depth."
+            confidenceLevel="High (94%)"
+            industryReadiness="Production Ready"
+            summary="Aditi Rauthan displayed exceptional problem-solving skills, strong frontend and backend depth, and the ability to think through real-world system scenarios. Her clarity, domain understanding, and structured communication make her a highly capable full-stack engineer. Both interviewers confidently recommend her as a Strong Hire."
           />
 
           <ResourcesSection resources={resources} />
